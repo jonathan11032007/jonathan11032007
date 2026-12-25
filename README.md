@@ -7,8 +7,7 @@
 
 [![Email](https://img.shields.io/badge/Email-gemma.erica2007%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gemma.erica2007@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-jonathan11032007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jonathan11032007)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/
-gemma-erica-putra-163a50306)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]()
 
 </div>
 
