@@ -1,6 +1,7 @@
-<!-- Header Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:38bdae,100:70a5fd&height=210&section=header&text=Hi,%20I'm%20Gema!&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Information%20Systems%20%E2%80%A2%20QA%20Specialist%20%E2%80%A2%20AI/ML%20%26%20Web%20Dev&descAlignY=62&descSize=18" />
+
+# Hi, I'm Gema 👋
+### Information Systems Student • QA Specialist • AI/ML & Web Developer
 
   <!-- Typing SVG -->
   <a href="https://github.com/jonathan11032007">
