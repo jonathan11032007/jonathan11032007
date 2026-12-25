@@ -10,20 +10,19 @@
 
   <br/>
 
-  <!-- Social & Profile Views -->
-  <p>
+ <!-- Social & Profile Views -->
+  <p align="center">
     <a href="mailto:gemma.erica2007@gmail.com">
-      <img src="https://img.shields.io/badge/Email-gemma.erica2007%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+      <img src="https://img.shields.io/badge/Gmail-1a1b27?style=for-the-badge&logo=gmail&logoColor=EA4335" />
     </a>
     <a href="https://www.linkedin.com/in/gemma-erica-putra-163a50306">
-      <img src="https://img.shields.io/badge/LinkedIn-Gemma%20Erica%20Putra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+      <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logoColor=0A66C2" />
     </a>
     <a href="https://github.com/jonathan11032007">
-      <img src="https://img.shields.io/badge/GitHub-jonathan11032007-181717?style=for-the-badge&logo=github&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=ffffff" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=jonathan11032007&style=for-the-badge&color=38bdae" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=jonathan11032007&style=for-the-badge&color=1a1b27&labelColor=70a5fd&label=VIEWS" alt="Profile Views" />
   </p>
-</div>
 
 ---
 
